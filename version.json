@@ -1,6 +1,6 @@
 {
-    "version": "2.17.1",
-    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.17.1/LoSuk.exe",
-    "notes": "더보기·생활·제작·재련 탭은 2부에서 거래소 재료가 바뀌어 지금은 제대로 계산되지 않습니다. 새 자료로 갱신할 때까지 금액을 사용하지 말아 주세요. 해당 탭에 안내 문구를 넣었습니다. 낙원 시즌 5 반영(2.17.0) 포함 — 이전 버전에서 업데이트하면 천상 입장 횟수와 지옥 열쇠가 한 번 초기화됩니다.",
-    "sha256": "f4b83b2e066185fc79cf360f9bb5d5124a5602852191d61929c43c80a35ed486"
+    "version": "2.18.0",
+    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.18.0/LoSuk.exe",
+    "notes": "더보기 탭을 2부 기준 비용과 장비 확률로 바꾸고, 판매가 종료된 마리샵 탭을 숨겼습니다. 크리스탈 시세 입력칸은 생활 탭으로 옮겼습니다. 생활·제작·재련 탭은 아직 갱신 전이니 금액을 사용하지 마세요. 2.17.0 이전 버전에서 업데이트하면 천상 입장 횟수와 지옥 열쇠가 한 번 초기화됩니다.",
+    "sha256": "f9341b4e602daf43d16c065cde7d8a664838b03c5feaacbaddec4ecb43835599"
 }
