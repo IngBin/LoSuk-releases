@@ -1,6 +1,6 @@
 {
-    "version": "2.16.0",
-    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.16.0/LoSuk.exe",
-    "notes": "2부(12/23) 기준으로 숙제 탭을 개편했습니다 — 모험가 의뢰(하루 5회)와 휴식 보너스, 가디언 프론티어, 황금 나침반, 월드 보스 체크. 예전 휴식게이지는 0에서 시작하니 필요하면 직접 입력하세요. 더보기·피해량컷·재련·생활·제작·낙원 탭은 아직 2부 이전 기준입니다.",
-    "sha256": "adbe2336e60e940e53ec07f488a9633e40173747695a6029375a8c4adb187500"
+    "version": "2.17.0",
+    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.17.0/LoSuk.exe",
+    "notes": "낙원 시즌 5를 반영했습니다 — 시즌 주차·개방 단계 표시, 천상 입장 횟수 매주 5회 자동 회복. 입장 횟수와 지옥 열쇠는 한 번 초기화되니 이미 고쳐 두었다면 다시 입력해 주세요. 지옥 보상 효율표는 새 보상표가 확인될 때까지 숨깁니다. 더보기·피해량컷·재련·생활·제작 탭은 아직 2부 이전 기준입니다.",
+    "sha256": "417d8a0ec3a6a03cf7fe7ea388937ba9eed6559bd916d9760ab3a9afa2a5a791"
 }
