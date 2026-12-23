@@ -1,6 +1,6 @@
 {
-    "version": "2.15.0",
-    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.15.0/LoSuk.exe",
-    "notes": "2부(12/23) 기준으로 숙제 탭 레이드 골드를 개편했습니다 — 벨가르딘·세르카·지평의 성당 골드/더보기 비용, 마스터 난이도, 주간 골드 2회, 7번째 캐릭터부터 귀속 골드, 동료 모드, 최소 전투력. 저장된 난이도 선택은 한 번 초기화됩니다. 다른 탭은 아직 2부 이전 기준입니다.",
-    "sha256": "5987ec0d93687cda31e716e17fdb482eda3c4bd19d1f825f17887cdf60e36ea1"
+    "version": "2.16.0",
+    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.16.0/LoSuk.exe",
+    "notes": "2부(12/23) 기준으로 숙제 탭을 개편했습니다 — 모험가 의뢰(하루 5회)와 휴식 보너스, 가디언 프론티어, 황금 나침반, 월드 보스 체크. 예전 휴식게이지는 0에서 시작하니 필요하면 직접 입력하세요. 더보기·피해량컷·재련·생활·제작·낙원 탭은 아직 2부 이전 기준입니다.",
+    "sha256": "adbe2336e60e940e53ec07f488a9633e40173747695a6029375a8c4adb187500"
 }
