@@ -1,6 +1,6 @@
 {
-    "version": "2.14.0",
-    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.14.0/LoSuk.exe",
-    "notes": "⚠ 이번 버전부터 각자 API 키를 입력해야 합니다. 앱에 내장돼 있던 공용 API 키를 제거했습니다 — 개인 키를 저장하지 않았다면 업데이트 후 시세·캐릭터 정보가 나오지 않습니다. 숙제 탭 상단 'API 키 발급 후 사용' 옆 '발급 방법'을 따라 로스트아크 개발자 사이트에서 무료로 키를 발급받아(1~2분) 붙여넣고 'API 키 저장'을 누르세요.",
-    "sha256": "0900c19cca339a2cec7515d084d4109b1a6d511079ca24b3d05804cdd6c6a693"
+    "version": "2.15.0",
+    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.15.0/LoSuk.exe",
+    "notes": "2부(12/23) 기준으로 숙제 탭 레이드 골드를 개편했습니다 — 벨가르딘·세르카·지평의 성당 골드/더보기 비용, 마스터 난이도, 주간 골드 2회, 7번째 캐릭터부터 귀속 골드, 동료 모드, 최소 전투력. 저장된 난이도 선택은 한 번 초기화됩니다. 다른 탭은 아직 2부 이전 기준입니다.",
+    "sha256": "5987ec0d93687cda31e716e17fdb482eda3c4bd19d1f825f17887cdf60e36ea1"
 }
