@@ -1,6 +1,6 @@
 {
-    "version": "2.19.0",
-    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.19.0/LoSuk.exe",
-    "notes": "재련 탭을 2부 슬롯 재련 기준으로 바꿨습니다. 무기·완갑·방어구 0~25단계의 평균·최대 비용과 재료 수량을 새 재료 시세로 계산합니다. 생활·제작 탭은 아직 갱신 전이니 금액을 사용하지 마세요. 2.17.0 이전 버전에서 업데이트하면 천상 입장 횟수와 지옥 열쇠가 한 번 초기화됩니다.",
-    "sha256": "3947dbbf0020f5daf6db5d5f14eebcc7dc81993d643d09216bd1eab4708ab8f6"
+    "version": "2.20.0",
+    "downloadUrl": "https://github.com/IngBin/LoSuk-releases/releases/download/v2.20.0/LoSuk.exe",
+    "notes": "제작 탭을 2부 레시피 기준으로 바꿨습니다. 루멘테르 융화 재료·장신구 마력핵·보구 마력핵을 추가하고 배틀 아이템·요리 재료를 생명의 결정으로 바꿨습니다. 생활 탭은 아직 갱신 전이니 금액을 사용하지 마세요. 2.17.0 이전 버전에서 업데이트하면 천상 입장 횟수와 지옥 열쇠가 한 번 초기화됩니다.",
+    "sha256": "d9cc44edaf939641684ceac7382bd8f2bca427699d3c412bac88cc9278a203ba"
 }
